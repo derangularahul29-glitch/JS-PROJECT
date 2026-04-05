@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": "W7iydXO8E2A",
+      "email": "user1@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "A5wbJ1mNfoM",
+      "email": "user2@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "IYfOjkkxm7",
+      "email": "user3@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "0OWKJpHHksM",
+      "email": "user4@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "NG3W9C7p9Aw",
+      "email": "user5@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "4vrvFbYFrfc",
+      "email": "derangularahul29@gmail.com",
+      "password": "12345"
+    },
+    {
+      "email": "derangularahul29@gmail.com",
+      "password": "12345",
+      "id": "ZFwsWlT1xpc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
